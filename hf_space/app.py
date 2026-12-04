@@ -8,9 +8,10 @@ required for this free-first demo route.
 import os
 import tempfile
 
+# Import ZeroGPU before libraries that may initialize CUDA.
+import spaces
 import gradio as gr
 import soundfile as sf
-import spaces
 import torch
 from diffusers import AceStepPipeline
 
