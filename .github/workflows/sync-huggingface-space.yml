@@ -32,7 +32,7 @@ jobs:
           echo "Hugging Face Space target: $HF_SPACE_REPO"
 
       - name: Sync Space files
-        uses: huggingface/hub-sync@v0.1.0
+        uses: huggingface/hub-sync@v0.3.0
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: ${{ env.HF_SPACE_REPO }}
